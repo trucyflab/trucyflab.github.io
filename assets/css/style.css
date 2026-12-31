@@ -526,3 +526,54 @@ tr:nth-child(even) {
     }
 
 }
+
+
+/* ==========================================
+   14. MACEWAN UNIVERSITY LOGO
+   ========================================== */
+
+.header-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.university-logo-link {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.university-logo {
+    width: 240px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Tablet and mobile adjustments */
+
+@media (max-width: 768px) {
+
+    .university-logo {
+        width: 150px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .university-logo-link {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .university-logo {
+        width: 180px;
+    }
+
+}
