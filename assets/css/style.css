@@ -116,11 +116,6 @@ img {
     color: var(--muted-text);
 }
 
-.university-logo {
-    width: 200px;
-    height: auto;
-    object-fit: contain;
-}
 
 /* 4. NAVIGATION MENU */
 
@@ -533,6 +528,7 @@ tr:nth-child(even) {
 }
 
 
+
 /* ==========================================
    14. MACEWAN UNIVERSITY LOGO
    ========================================== */
@@ -555,7 +551,8 @@ tr:nth-child(even) {
     object-fit: contain;
 }
 
-/* Tablet and mobile adjustments */
+
+/* Tablet adjustments */
 
 @media (max-width: 768px) {
 
@@ -564,6 +561,9 @@ tr:nth-child(even) {
     }
 
 }
+
+
+/* Mobile adjustments */
 
 @media (max-width: 600px) {
 
