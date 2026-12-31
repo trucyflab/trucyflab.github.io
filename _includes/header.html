@@ -3,6 +3,7 @@
 
     <div class="header-container">
 
+        <!-- TruCyF Lab Logo -->
         <a href="{{ '/' | relative_url }}"
            class="logo-link">
 
@@ -12,6 +13,7 @@
 
         </a>
 
+        <!-- Lab Name and Affiliation -->
         <div class="header-text">
 
             <a href="{{ '/' | relative_url }}"
@@ -28,6 +30,22 @@
             </div>
 
         </div>
+
+        <!-- MacEwan University Logo -->
+        {% if page.url == "/" %}
+
+        <a href="https://www.macewan.ca/"
+           class="university-logo-link"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <img src="{{ '/assets/images/macewan-logo.webp' | relative_url }}"
+                 alt="MacEwan University"
+                 class="university-logo">
+
+        </a>
+
+        {% endif %}
 
     </div>
 
