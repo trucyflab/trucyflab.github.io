@@ -1,0 +1,53 @@
+
+<header class="site-header">
+
+    <div class="header-container">
+
+        <a href="{{ '/' | relative_url }}"
+           class="logo-link">
+
+            <img src="{{ '/assets/images/logo.png' | relative_url }}"
+                 alt="Trustworthy Cyber Futures Lab Logo"
+                 class="lab-logo">
+
+        </a>
+
+        <div class="header-text">
+
+            <a href="{{ '/' | relative_url }}"
+               class="lab-title">
+                {{ site.title }}
+            </a>
+
+            <div class="lab-affiliation">
+                {{ site.department }}
+            </div>
+
+            <div class="lab-affiliation">
+                {{ site.institution }}
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+<nav class="navigation">
+
+    <div class="nav-container">
+
+        {% for item in site.navigation %}
+
+        <a href="{{ item.url | relative_url }}"
+           class="nav-link {% if page.url == item.url %}active{% endif %}">
+
+            {{ item.title }}
+
+        </a>
+
+        {% endfor %}
+
+    </div>
+
+</nav>
