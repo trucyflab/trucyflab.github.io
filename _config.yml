@@ -1,0 +1,63 @@
+# ==========================================
+# TruCyF Lab Website Configuration
+# ==========================================
+
+# General information
+title: Trustworthy Cyber Futures Lab
+short_title: TruCyF Lab
+
+description: >
+  Advancing cybersecurity, digital forensics,
+  and trustworthy artificial intelligence.
+
+# Website address
+url: "https://trucyflab.github.io"
+baseurl: ""
+
+# Institutional affiliation
+institution: MacEwan University
+department: Department of Computer Science
+location: Edmonton, Alberta, Canada
+
+# Lab logo
+logo: /assets/images/logo.png
+
+# Markdown configuration
+markdown: kramdown
+
+# Default page layout
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Website navigation menu
+navigation:
+  - title: Home
+    url: /
+
+  - title: Research
+    url: /research/
+
+  - title: People
+    url: /people/
+
+  - title: Publications
+    url: /publications/
+
+  - title: Projects
+    url: /projects/
+
+  - title: News
+    url: /news/
+
+  - title: Opportunities
+    url: /opportunities/
+
+  - title: Contact
+    url: /contact/
+
+# Files excluded from the published website
+exclude:
+  - README.md
