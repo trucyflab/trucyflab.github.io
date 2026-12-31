@@ -116,6 +116,11 @@ img {
     color: var(--muted-text);
 }
 
+.university-logo {
+    width: 240px;
+    height: auto;
+    object-fit: contain;
+}
 
 /* 4. NAVIGATION MENU */
 
