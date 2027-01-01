@@ -1317,3 +1317,109 @@ tr:nth-child(even) {
     color: var(--nav-hover);
     text-decoration: underline;
 }
+
+
+/* ====================================================================================================================
+   24. ENHANCED WEBSITE HEADER
+   ========================================== */
+
+:root {
+    --logo-height: 140px;
+}
+
+
+/* Header Container */
+
+.header-container {
+    max-width: 1500px;
+    padding: 25px 30px;
+    gap: 30px;
+}
+
+
+/* Lab Logo */
+
+.lab-logo {
+    height: var(--logo-height);
+    width: auto;
+    object-fit: contain;
+}
+
+
+/* Lab Title */
+
+.lab-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #000000;
+}
+
+.lab-title:hover {
+    color: #000000;
+}
+
+
+/*------------------------------------------------------
+Department and University Affiliation ------------------*/
+
+.lab-affiliation {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.5;
+    color: #444444;
+    margin-top: 8px;
+}
+
+
+/*---------------------------------------------------------
+Responsive Header ----------------------------------------*/
+
+@media (max-width: 1200px) {
+
+    .lab-title {
+        font-size: 38px;
+    }
+
+    .lab-logo {
+        height: 115px;
+    }
+
+    .lab-affiliation {
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .lab-title {
+        font-size: 30px;
+    }
+
+    .lab-logo {
+        height: 100px;
+    }
+
+    .lab-affiliation {
+        font-size: 15px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .header-container {
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .lab-title {
+        font-size: 26px;
+    }
+
+    .lab-logo {
+        height: 100px;
+    }
+
+}
