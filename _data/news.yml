@@ -1,26 +1,148 @@
 
+# ==========================================
+# TRUCYF LAB NEWS AND ACHIEVEMENTS
+# ==========================================
+
+
+# JOURNAL PUBLICATIONS — 2026
+
+- date: "2026-12-10"
+  category: "Journal Publication"
+  title: "A Data-Driven Decision-Support Framework for Police Emergency Call Classification"
+  authors: >
+    Rowland Afun, Angelo Divinagracia, Christian Villafranca,
+    Patrick Capito, Herson Aldrich Dulay,
+    Mahdi Daghmehchi Firoozjaei
+  venue: "Inspire Intelligence Journal"
+  details: "Volume 1, Issue 3, Pages 160–168, 2026"
+  description: >
+    Presents a data-driven decision-support framework to
+    assist police dispatch operators in identifying likely
+    emergency incident categories.
+  url: "https://doi.org/10.65718/inspireAI.2026.1014"
+  icon: "book-open"
+
+
+- date: "2026-08-29"
+  category: "Journal Publication"
+  title: "Blockchain feature extraction and behavioral profiling for illicit transaction analysis"
+  authors: >
+    Mahdi Daghmehchi Firoozjaei, MinChang Kim,
+    Hyoungshick Kim, Arash Habibi Lashkari,
+    Ali A. Ghorbani
+  venue: "Forensic Science International: Digital Investigation"
+  details: "Volume 58, Article 302197, September 2026"
+  description: >
+    Introduces and evaluates a blockchain profiling taxonomy
+    for characterizing behavioral differences between
+    illicit and legitimate cryptocurrency transactions.
+  url: "https://doi.org/10.1016/j.fsidi.2026.302197"
+  icon: "book-open"
+
+
+- date: "2026-03-01"
+  date_label: "March 2026"
+  category: "Journal Publication"
+  title: "DNS user profiling and risk assessment: A learning approach"
+  authors: >
+    Yaser Baseri, Mahdi Daghmehchi Firoozjaei,
+    Somayeh Sadeghi, Ali Ghorbani,
+    William Belanger, Roozbeh Razavi-Far
+  venue: "Future Generation Computer Systems"
+  details: "Volume 176, Article 108180, March 2026"
+  description: >
+    Develops a graph-based learning approach for assessing
+    cybersecurity risks associated with users and domains
+    through DNS traffic analysis.
+  url: "https://doi.org/10.1016/j.future.2025.108180"
+  icon: "book-open"
+
+
+- date: "2026-01-01"
+  date_label: "2026"
+  category: "Journal Publication"
+  title: "Proactive Cyber Defense: User-Centric Risk Assessment in DNS Traffic Through Graph-Based Learning"
+  authors: >
+    Yaser Baseri, Mahdi Daghmehchi Firoozjaei,
+    Somayeh Sadeghi, Ali A. Ghorbani,
+    William Belanger
+  venue: "IEEE Access"
+  details: "Volume 14, Pages 2770–2783, 2026"
+  description: >
+    Investigates graph-based machine learning methods
+    for user-centric cybersecurity risk assessment
+    and proactive network defense.
+  url: "https://doi.org/10.1109/ACCESS.2025.3648445"
+  icon: "book-open"
+
+
+# CONFERENCE PUBLICATIONS AND PRESENTATIONS — 2026
+
 - date: "2026-08-21"
   category: "Conference Presentation"
-  title: "CLEAR-911 Research Presented at ICICET 2026"
+  title: "A Data-Driven Decision-Support Framework for Police Emergency Call Classification"
+  authors: >
+    Rowland Afun, Angelo Divinagracia, Christian Villafranca,
+    Patrick Capito, Herson Aldrich Dulay,
+    Mahdi Daghmehchi Firoozjaei
+  venue: >
+    2nd International Conference on Intelligent Systems
+    and Computational Strategies in Engineering
+    and Technology (ICICET 2026)
+  details: "Vancouver, Canada"
   description: >
-    Our research on a data-driven decision-support framework
-    for police emergency call classification was presented
-    at ICICET 2026 in Vancouver, Canada.
+    Presented the CLEAR-911 research framework for
+    data-driven emergency incident classification
+    and dispatch decision support.
   icon: "presentation"
+
+
+- date: "2026-07-01"
+  date_label: "July 2026"
+  category: "Conference Publication"
+  title: "Transaction Based Blockchain Profiling for Dark Web Cryptocurrency Forensics"
+  authors: >
+    MinChang Kim, Mahdi Daghmehchi Firoozjaei,
+    Hyoungshick Kim, Qing Tan
+  venue: >
+    IEEE International Conference on Computers,
+    Software, and Applications (COMPSAC 2026)
+  details: "Pages 1747–1748, 2026"
+  description: >
+    Presents a transaction-centric profiling approach
+    for identifying behavioral characteristics relevant
+    to cryptocurrency forensic investigations.
+  url: "https://doi.org/10.1109/COMPSAC69091.2026.00240"
+  icon: "presentation"
+
 
 - date: "2026-05-18"
   category: "Conference Presentation"
-  title: "Emergency Incident Classification Research at CCECE 2026"
+  title: "A Machine Learning Based Classification and Reliability Framework for Fire Related Emergency Calls"
+  authors: >
+    Herson Aldrich Dulay, Patrick Capito,
+    Christian Villafranca, Rowland Afun,
+    Angelo Divinagracia, Mahdi Daghmehchi Firoozjaei
+  venue: >
+    IEEE Canadian Conference on Electrical and
+    Computer Engineering (CCECE 2026)
+  details: "Montreal, Canada, Pages 201–206"
   description: >
-    Our research on emergency incident classification
-    was presented at CCECE 2026 in Montreal, Canada.
+    Investigates machine learning methods for incident
+    classification and reliability assessment
+    of fire-related emergency calls.
+  url: "https://doi.org/10.1109/CCECE68150.2026.11610403"
   icon: "presentation"
+
+
+# ACADEMIC EVENTS — 2026
 
 - date: "2026-03-03"
   category: "Academic Event"
-  title: "Cybersecurity at a Crossroads"
+  title: "Cybersecurity at a Crossroads: Autonomous AI and the Rise of Cyber Resilience"
+  venue: "Cybersecurity Awareness Series, MacEwan University"
   description: >
-    The Cybersecurity Awareness Series explored autonomous
-    artificial intelligence and the rise of cyber resilience
-    at MacEwan University.
+    An academic event exploring autonomous artificial
+    intelligence, emerging cybersecurity challenges,
+    and cyber resilience.
   icon: "users"
