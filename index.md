@@ -167,11 +167,7 @@ title: Home
 
 
 
-## Our Mission
 
-To develop innovative, reliable, and practical cybersecurity
-solutions through interdisciplinary research, collaboration,
-and student training.
 
 ## Contact
 
