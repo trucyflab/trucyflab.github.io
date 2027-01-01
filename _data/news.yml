@@ -1,0 +1,26 @@
+
+- date: "2026-08-21"
+  category: "Conference Presentation"
+  title: "CLEAR-911 Research Presented at ICICET 2026"
+  description: >
+    Our research on a data-driven decision-support framework
+    for police emergency call classification was presented
+    at ICICET 2026 in Vancouver, Canada.
+  icon: "presentation"
+
+- date: "2026-05-18"
+  category: "Conference Presentation"
+  title: "Emergency Incident Classification Research at CCECE 2026"
+  description: >
+    Our research on emergency incident classification
+    was presented at CCECE 2026 in Montreal, Canada.
+  icon: "presentation"
+
+- date: "2026-03-03"
+  category: "Academic Event"
+  title: "Cybersecurity at a Crossroads"
+  description: >
+    The Cybersecurity Awareness Series explored autonomous
+    artificial intelligence and the rise of cyber resilience
+    at MacEwan University.
+  icon: "users"
