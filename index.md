@@ -3,6 +3,24 @@ layout: default
 title: Home
 ---
 
+<section class="home-banner">
+
+    <div class="home-banner-label">
+        TRUSTWORTHY CYBER FUTURES LAB
+    </div>
+
+    <h1>
+        Building a Secure and Trustworthy Digital Future
+    </h1>
+
+    <p>
+        Advancing cybersecurity, digital forensics,
+        and trustworthy artificial intelligence through
+        innovative research, education, and collaboration.
+    </p>
+
+</section>
+
 # Welcome to the Trustworthy Cyber Futures Lab
 
 **TruCyF Lab | MacEwan University | Edmonton, Canada**
