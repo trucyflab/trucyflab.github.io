@@ -3,7 +3,9 @@
    ========================================== */
 
 
-/* 1. GLOBAL DESIGN VARIABLES */
+/*======================================================================================================================
+1. GLOBAL DESIGN VARIABLES 
+=================================================*/
 
 :root {
     --primary: #800B32;
@@ -21,7 +23,9 @@
 }
 
 
-/* 2. GENERAL PAGE SETTINGS */
+/*=======================================================================================================================
+2. GENERAL PAGE SETTINGS
+======================================================*/
 
 * {
     box-sizing: border-box;
@@ -64,7 +68,9 @@ img {
 }
 
 
-/* 3. WEBSITE HEADER */
+/*========================================================================================================================
+3. WEBSITE HEADER 
+==================================================*/
 
 .site-header {
     background: white;
@@ -122,7 +128,9 @@ img {
     object-fit: contain;
 }
 
-/* 4. NAVIGATION MENU */
+/*=======================================================================================================================
+4. NAVIGATION MENU 
+==============================================*/
 
 .navigation {
     background: var(--primary);
@@ -990,4 +998,67 @@ tr:nth-child(even) {
     width: 60px;
     height: 60px;
     stroke-width: 1.5;
+}
+
+
+/* =======================================================================================================================
+   20. TRUCYF LAB INDEPENDENT COLOR SCHEME
+   ========================================== */
+
+:root {
+    --section-color: #142B4A;
+}
+
+
+/* Main Section Headings */
+
+.main-content h1,
+.main-content h2 {
+    color: var(--section-color);
+    border-bottom-color: var(--section-color);
+}
+
+
+/* Preserve White Welcome Banner Heading */
+
+.home-banner h1 {
+    color: #FFFFFF;
+    border: none;
+}
+
+
+/* Lab Mission */
+
+.lab-mission {
+    border-left-color: var(--section-color);
+}
+
+.lab-mission h3 {
+    color: var(--section-color);
+}
+
+
+/* Research Area Cards */
+
+.home-research .research-card {
+    border-left-color: var(--section-color);
+}
+
+.research-icon {
+    color: var(--section-color);
+}
+
+.research-link {
+    color: var(--section-color);
+}
+
+
+/* Featured Research Projects */
+
+.project-icon {
+    color: var(--section-color);
+}
+
+.project-content a {
+    color: var(--section-color);
 }
