@@ -1527,3 +1527,26 @@ Responsive Header ----------------------------------------*/
     }
 
 }
+
+/* ====================================================================================================================
+   27. PERSONAL ACADEMIC WEBSITE ICON
+   ========================================== */
+
+.personal-profile {
+    color: var(--section-color);
+}
+
+.personal-profile svg {
+    width: 40px;
+    height: 40px;
+    stroke-width: 1.8;
+}
+
+@media (max-width: 768px) {
+
+    .personal-profile svg {
+        width: 32px;
+        height: 32px;
+    }
+
+}
