@@ -1102,3 +1102,163 @@ tr:nth-child(even) {
     background-color: var(--nav-active);
     color: #202C38;
 }
+
+
+/* =====================================================================================================================
+   22. LATEST NEWS AND ACHIEVEMENTS
+   ========================================== */
+
+.latest-news {
+    margin-bottom: 40px;
+}
+
+.latest-news h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--section-color);
+    border-bottom: 2px solid var(--section-color);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* News Cards */
+
+.latest-news .news-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 22px;
+    background-color: #FFFFFF;
+    border: 1px solid #E0E0E0;
+    border-left: 5px solid var(--nav-active);
+    border-radius: 6px;
+    transition: box-shadow 0.2s ease;
+}
+
+.latest-news .news-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* News Icons */
+
+.news-icon {
+    flex-shrink: 0;
+    color: var(--section-color);
+    background-color: #FFF5D1;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.news-icon svg {
+    width: 40px;
+    height: 40px;
+    stroke-width: 1.5;
+}
+
+.news-content {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* Date and Category */
+
+.news-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.latest-news .news-date {
+    font-size: 14px;
+    font-weight: 600;
+    color: #666666;
+}
+
+.news-category {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--nav-color);
+    background-color: #FFF5D1;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
+
+/* News Title and Description */
+
+.news-content h3 {
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--section-color);
+    margin: 0 0 10px;
+}
+
+.news-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #333333;
+    margin: 0;
+}
+
+
+/* View All News Button */
+
+.all-news-link {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.all-news-link .button {
+    background-color: var(--nav-color);
+    color: #FFFFFF;
+}
+
+.all-news-link .button:hover {
+    background-color: var(--nav-active);
+    color: var(--nav-color);
+}
+
+
+/* Responsive Adjustments */
+
+@media (max-width: 768px) {
+
+    .latest-news h2 {
+        font-size: 24px;
+    }
+
+    .latest-news .news-card {
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .news-icon svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .news-content h3 {
+        font-size: 19px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .latest-news .news-card {
+        flex-direction: column;
+    }
+
+}
