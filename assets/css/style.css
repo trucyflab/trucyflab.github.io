@@ -587,3 +587,103 @@ tr:nth-child(even) {
     }
 
 }
+
+
+/* ==========================================
+   15. HOMEPAGE SIDEBARS
+   ========================================== */
+
+.homepage-layout {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1200px) 200px;
+    gap: 25px;
+    width: 100%;
+    max-width: 1800px;
+    margin: 0 auto;
+    padding: 0 25px;
+    box-sizing: border-box;
+    justify-content: center;
+    align-items: start;
+    flex: 1;
+}
+
+.homepage-layout .main-content {
+    min-width: 0;
+    width: 100%;
+    margin: 0;
+}
+
+.homepage-sidebar {
+    padding-top: 45px;
+    text-align: center;
+}
+
+.sidebar-logo {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+.director-portrait {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+.director-caption {
+    margin-top: 12px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333333;
+}
+
+
+/* Smaller desktop screens */
+
+@media (max-width: 1200px) {
+
+    .homepage-layout {
+        grid-template-columns: 150px minmax(0, 1fr) 150px;
+        gap: 15px;
+        padding: 0 15px;
+    }
+
+}
+
+
+/* Tablets and mobile devices */
+
+@media (max-width: 900px) {
+
+    .homepage-layout {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 0 15px;
+    }
+
+    .homepage-sidebar {
+        padding-top: 20px;
+    }
+
+    .left-sidebar {
+        order: 0;
+    }
+
+    .homepage-layout .main-content {
+        order: 1;
+    }
+
+    .right-sidebar {
+        order: 2;
+        padding-bottom: 30px;
+    }
+
+    .sidebar-logo {
+        width: 120px;
+    }
+
+    .director-portrait {
+        width: 180px;
+    }
+
+}
