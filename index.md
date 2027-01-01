@@ -59,28 +59,105 @@ title: Home
 </section>
 
 
+<section class="home-research">
 
-## Our Research Areas
+    <h2>Research Areas</h2>
 
-### Cryptocurrency and Blockchain Forensics
+    <p class="research-intro">
+        Our research addresses emerging cybersecurity challenges
+        through four interconnected research pillars.
+    </p>
 
-Blockchain transaction analysis, cryptocurrency profiling,
-and investigation of illicit financial activities.
+    <div class="research-grid">
 
-### Industrial IoT and Critical Infrastructure Security
+        <!-- Research Pillar 1 -->
+        <div class="research-card">
 
-Security of industrial control systems, ransomware analysis,
-memory forensics, and critical infrastructure protection.
+            <div class="research-number">01</div>
 
-### Trustworthy AI and Public Safety
+            <h3>Cryptocurrency and Blockchain Forensics</h3>
 
-Explainable and reliable artificial intelligence for
-emergency response and safety-critical decision-support systems.
+            <p>
+                Blockchain transaction analysis, behavioral
+                profiling, cryptocurrency-related cybercrime,
+                illicit financial activity, and digital forensics.
+            </p>
 
-### Network Security and Privacy
+            <a href="{{ '/research/#blockchain' | relative_url }}"
+               class="research-link">
+                Learn more &rarr;
+            </a>
 
-DNS-based behavioral profiling, malicious activity detection,
-network security, and privacy protection.
+        </div>
+
+
+        <!-- Research Pillar 2 -->
+        <div class="research-card">
+
+            <div class="research-number">02</div>
+
+            <h3>Industrial and Critical Infrastructure Security</h3>
+
+            <p>
+                ICS/SCADA security, Industrial IoT, ransomware
+                analysis, malware reverse engineering, and
+                memory forensics.
+            </p>
+
+            <a href="{{ '/research/#industrial-security' | relative_url }}"
+               class="research-link">
+                Learn more &rarr;
+            </a>
+
+        </div>
+
+
+        <!-- Research Pillar 3 -->
+        <div class="research-card">
+
+            <div class="research-number">03</div>
+
+            <h3>Trustworthy AI and Public Safety</h3>
+
+            <p>
+                Explainable artificial intelligence, evidence
+                reliability assessment, human-AI collaboration,
+                and intelligent decision-support systems.
+            </p>
+
+            <a href="{{ '/research/#trustworthy-ai' | relative_url }}"
+               class="research-link">
+                Learn more &rarr;
+            </a>
+
+        </div>
+
+
+        <!-- Research Pillar 4 -->
+        <div class="research-card">
+
+            <div class="research-number">04</div>
+
+            <h3>Network Security and Privacy</h3>
+
+            <p>
+                DNS-based behavioral profiling, malicious web
+                activity detection, network traffic analysis,
+                and cybersecurity risk assessment.
+            </p>
+
+            <a href="{{ '/research/#network-security' | relative_url }}"
+               class="research-link">
+                Learn more &rarr;
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
 
 ## Our Mission
 
