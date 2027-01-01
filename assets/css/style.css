@@ -1069,8 +1069,8 @@ tr:nth-child(even) {
 
 :root {
     --nav-color: #174A36;
-    --nav-hover: #216349;
-    --nav-active: #0D3324;
+    --nav-hover: #0D3324;
+    --nav-active: #216349;
 }
 
 
