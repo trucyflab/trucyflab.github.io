@@ -432,7 +432,9 @@ tr:nth-child(even) {
 }
 
 
-/* 13. MOBILE RESPONSIVE DESIGN */
+/* ====================================================
+   13. MOBILE RESPONSIVE DESIGN 
+   ==================================================*/
 
 @media (max-width: 768px) {
 
@@ -633,9 +635,17 @@ tr:nth-child(even) {
 
 .director-caption {
     margin-top: 12px;
-    font-size: 16px;
-    line-height: 1.5;
-    color: #333333;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #000000;
+    text-align: center;
+}
+
+.director-caption .director-name {
+    font-size: 26px;
+    font-weight: 700;
+    color: #000000;
 }
 
 
