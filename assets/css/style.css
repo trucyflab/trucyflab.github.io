@@ -1064,13 +1064,13 @@ tr:nth-child(even) {
 }
 
 /* ===================================================================================================================
-   21. DARK GREEN NAVIGATION BAR
+   21. CHARCOAL AND YELLOW NAVIGATION BAR
    ========================================== */
 
 :root {
-    --nav-color: #174A36;
-    --nav-hover: #0D3324;
-    --nav-active: #216349;
+    --nav-color: #202C38;
+    --nav-hover: #3D4C5C;
+    --nav-active: #F4C430;
 }
 
 
@@ -1100,5 +1100,5 @@ tr:nth-child(even) {
 
 .navigation .nav-link.active {
     background-color: var(--nav-active);
-    color: #FFFFFF;
+    color: #202C38;
 }
