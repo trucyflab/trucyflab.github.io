@@ -1062,3 +1062,43 @@ tr:nth-child(even) {
 .project-content a {
     color: var(--section-color);
 }
+
+/* ===================================================================================================================
+   21. DARK GREEN NAVIGATION BAR
+   ========================================== */
+
+:root {
+    --nav-color: #174A36;
+    --nav-hover: #216349;
+    --nav-active: #0D3324;
+}
+
+
+/* Navigation Background */
+
+.navigation {
+    background-color: var(--nav-color);
+}
+
+
+/* Navigation Links */
+
+.navigation .nav-link {
+    color: #FFFFFF;
+}
+
+
+/* Mouse Hover */
+
+.navigation .nav-link:hover {
+    background-color: var(--nav-hover);
+    color: #FFFFFF;
+}
+
+
+/* Currently Selected Page */
+
+.navigation .nav-link.active {
+    background-color: var(--nav-active);
+    color: #FFFFFF;
+}
