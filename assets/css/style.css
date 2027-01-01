@@ -1262,3 +1262,58 @@ tr:nth-child(even) {
     }
 
 }
+
+
+/* ========================================================================================================================
+   23. NEWS PUBLICATION INFORMATION
+   ========================================== */
+
+
+/* Authors */
+
+.news-authors {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.7;
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+
+/* Journal or Conference Name */
+
+.news-venue {
+    font-size: 16px;
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--section-color);
+    margin-bottom: 5px;
+}
+
+
+/* Volume, Issue, Pages and Location */
+
+.news-details {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666666;
+    margin-bottom: 12px;
+}
+
+
+/* Publication Link */
+
+.news-publication-link {
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--section-color);
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+.news-publication-link:hover {
+    color: var(--nav-hover);
+    text-decoration: underline;
+}
