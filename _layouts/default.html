@@ -22,9 +22,50 @@
 
     {% include header.html %}
 
+    {% if page.url == "/" or page.url == "/index.html" %}
+
+<div class="homepage-layout">
+
+    <!-- Left Sidebar -->
+    <aside class="homepage-sidebar left-sidebar">
+
+        <img src="{{ '/assets/images/lab-logo.webp' | relative_url }}"
+             alt="TruCyF Lab Logo"
+             class="sidebar-logo">
+
+    </aside>
+
+    <!-- Main Homepage Content -->
     <main class="main-content">
+
         {{ content }}
+
     </main>
+
+    <!-- Right Sidebar -->
+    <aside class="homepage-sidebar right-sidebar">
+
+        <img src="{{ '/assets/images/director.webp' | relative_url }}"
+             alt="TruCyF Lab Director"
+             class="director-portrait">
+
+        <div class="director-caption">
+            <strong>Lab Director</strong>
+        </div>
+
+    </aside>
+
+</div>
+
+{% else %}
+
+<main class="main-content">
+
+    {{ content }}
+
+</main>
+
+{% endif %}
 
     {% include footer.html %}
 
