@@ -21,18 +21,44 @@ title: Home
 
 </section>
 
-# Welcome to the Trustworthy Cyber Futures Lab
 
-**TruCyF Lab | MacEwan University | Edmonton, Canada**
+<section class="about-lab">
 
-## Building a Secure and Trustworthy Digital Future
+    <h2>About Our Lab</h2>
 
-The Trustworthy Cyber Futures Lab (TruCyF Lab) is a research lab
-at the Department of Computer Science, MacEwan University.
+    <p>
+        The <strong>Trustworthy Cyber Futures Lab (TruCyF Lab)</strong>
+        is a research laboratory at the Department of Computer Science,
+        MacEwan University, Edmonton, Canada.
+        Our research focuses on addressing emerging cybersecurity
+        challenges and developing innovative solutions for secure,
+        resilient, and trustworthy digital systems.
+    </p>
 
-Our research focuses on advancing cybersecurity, digital
-forensics, privacy, and trustworthy artificial intelligence
-to address emerging security challenges in digital ecosystems.
+    <p>
+        Our research brings together cybersecurity, digital forensics,
+        artificial intelligence, and data-driven analytics to investigate
+        cyber threats, protect critical infrastructure, and enhance
+        the reliability of intelligent systems.
+    </p>
+
+    <div class="lab-mission">
+
+        <h3>Our Mission</h3>
+
+        <p>
+            To advance cybersecurity research, develop practical and
+            trustworthy technological solutions, and train the next
+            generation of cybersecurity researchers and professionals
+            through research, education, and collaboration with
+            academic, industry, and government partners.
+        </p>
+
+    </div>
+
+</section>
+
+
 
 ## Our Research Areas
 
