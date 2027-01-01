@@ -625,7 +625,7 @@ tr:nth-child(even) {
 }
 
 .director-portrait {
-    width: 200px;
+    width: 300px;
     max-width: 100%;
     height: auto;
     border-radius: 6px;
