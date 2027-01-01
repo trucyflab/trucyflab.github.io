@@ -165,3 +165,57 @@ title: Home
 
 </section>
 
+
+<section class="latest-news">
+
+    <h2>Latest News and Achievements</h2>
+
+    <div class="news-list">
+
+        {% assign sorted_news = site.data.news | sort: "date" | reverse %}
+
+        {% for item in sorted_news limit:3 %}
+
+        <article class="news-card">
+
+            <div class="news-icon">
+                <i data-lucide="{{ item.icon }}"></i>
+            </div>
+
+            <div class="news-content">
+
+                <div class="news-meta">
+
+                    <span class="news-date">
+                        {{ item.date | date: "%B %d, %Y" }}
+                    </span>
+
+                    <span class="news-category">
+                        {{ item.category }}
+                    </span>
+
+                </div>
+
+                <h3>{{ item.title }}</h3>
+
+                <p>{{ item.description }}</p>
+
+            </div>
+
+        </article>
+
+        {% endfor %}
+
+    </div>
+
+    <div class="all-news-link">
+
+        <a href="{{ '/news/' | relative_url }}"
+           class="button">
+            View All News and Achievements
+        </a>
+
+    </div>
+
+</section>
+
