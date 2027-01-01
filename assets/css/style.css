@@ -976,3 +976,18 @@ tr:nth-child(even) {
     }
 
 }
+
+/* ====================================================================================================================
+   19. RESEARCH AREA ICONS
+   ========================================== */
+
+.research-icon {
+    color: var(--primary);
+    margin-bottom: 18px;
+}
+
+.research-icon svg {
+    width: 60px;
+    height: 60px;
+    stroke-width: 1.5;
+}
