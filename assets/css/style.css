@@ -1423,3 +1423,107 @@ Responsive Header ----------------------------------------*/
     }
 
 }
+
+
+/* ======================================================================================================================
+   25. LAB DIRECTOR PROFILE LINKS
+   ========================================== */
+
+.director-profile-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 18px;
+}
+
+
+/* General Profile Icon Styling */
+
+.director-profile-links .profile-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    font-size: 40px;
+    line-height: 1;
+    text-decoration: none;
+    transition: transform 0.2s ease,
+                opacity 0.2s ease;
+}
+
+
+/* LinkedIn */
+
+.linkedin-profile {
+    color: #0077B5;
+}
+
+
+/* Google Scholar */
+
+.scholar-profile {
+    color: #4285F4;
+}
+
+
+/* MacEwan University */
+
+.university-profile {
+    color: #800B32;
+}
+
+.university-profile svg {
+    width: 40px;
+    height: 40px;
+    stroke-width: 1.8;
+}
+
+
+/* Mouse Hover Effect */
+
+.director-profile-links .profile-link:hover {
+    transform: translateY(-4px);
+    opacity: 0.8;
+}
+
+.director-profile-links .profile-link:focus-visible {
+    outline: 2px solid var(--section-color);
+    outline-offset: 4px;
+}
+
+
+/* Responsive Adjustments */
+
+@media (max-width: 768px) {
+
+    .director-profile-links {
+        gap: 16px;
+    }
+
+    .director-profile-links .profile-link {
+        font-size: 32px;
+        width: 36px;
+        height: 36px;
+    }
+
+    .university-profile svg {
+        width: 32px;
+        height: 32px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .director-profile-links .profile-link {
+        transition: none;
+    }
+
+    .director-profile-links .profile-link:hover {
+        transform: none;
+    }
+
+}
