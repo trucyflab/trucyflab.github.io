@@ -73,7 +73,9 @@ title: Home
         <!-- Research Pillar 1 -->
         <div class="research-card">
 
-            <div class="research-number">01</div>
+            <div class="research-icon">
+                <i data-lucide="bitcoin"></i>
+            </div>
 
             <h3>Cryptocurrency Forensics and Blockchain Profiling</h3>
 
@@ -94,7 +96,9 @@ title: Home
         <!-- Research Pillar 2 -->
         <div class="research-card">
 
-            <div class="research-number">02</div>
+            <div class="research-icon">
+                <i data-lucide="factory"></i>
+            </div>
 
             <h3>Industrial and Critical Infrastructure Security</h3>
 
@@ -115,7 +119,9 @@ title: Home
         <!-- Research Pillar 3 -->
         <div class="research-card">
 
-            <div class="research-number">03</div>
+            <div class="research-icon">
+                <i data-lucide="brain-circuit"></i>
+            </div>
 
             <h3>Trustworthy AI and Public Safety</h3>
 
@@ -136,7 +142,9 @@ title: Home
         <!-- Research Pillar 4 -->
         <div class="research-card">
 
-            <div class="research-number">04</div>
+            <div class="research-icon">
+                <i data-lucide="shield-check"></i>
+            </div>
 
             <h3>Network Security and Privacy</h3>
 
