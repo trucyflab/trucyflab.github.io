@@ -166,6 +166,7 @@ title: Home
 </section>
 
 
+
 <section class="latest-news">
 
     <h2>Latest News and Achievements</h2>
@@ -174,7 +175,7 @@ title: Home
 
         {% assign sorted_news = site.data.news | sort: "date" | reverse %}
 
-        {% for item in sorted_news limit:3 %}
+        {% for item in sorted_news limit:5 %}
 
         <article class="news-card">
 
@@ -187,7 +188,13 @@ title: Home
                 <div class="news-meta">
 
                     <span class="news-date">
-                        {{ item.date | date: "%B %d, %Y" }}
+
+                        {% if item.date_label %}
+                            {{ item.date_label }}
+                        {% else %}
+                            {{ item.date | date: "%B %d, %Y" }}
+                        {% endif %}
+
                     </span>
 
                     <span class="news-category">
@@ -196,9 +203,64 @@ title: Home
 
                 </div>
 
+
+                <!-- Publication or News Title -->
+
                 <h3>{{ item.title }}</h3>
 
+
+                <!-- List of Authors -->
+
+                {% if item.authors %}
+
+                <div class="news-authors">
+                    {{ item.authors }}
+                </div>
+
+                {% endif %}
+
+
+                <!-- Journal or Conference Name -->
+
+                {% if item.venue %}
+
+                <div class="news-venue">
+                    {{ item.venue }}
+                </div>
+
+                {% endif %}
+
+
+                <!-- Bibliographic Information -->
+
+                {% if item.details %}
+
+                <div class="news-details">
+                    {{ item.details }}
+                </div>
+
+                {% endif %}
+
+
+                <!-- Description -->
+
                 <p>{{ item.description }}</p>
+
+
+                <!-- Publication Link -->
+
+                {% if item.url %}
+
+                <a href="{{ item.url }}"
+                   class="news-publication-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    View Publication &rarr;
+
+                </a>
+
+                {% endif %}
 
             </div>
 
@@ -212,10 +274,11 @@ title: Home
 
         <a href="{{ '/news/' | relative_url }}"
            class="button">
+
             View All News and Achievements
+
         </a>
 
     </div>
 
 </section>
-
