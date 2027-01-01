@@ -165,13 +165,3 @@ title: Home
 
 </section>
 
-
-
-
-
-## Contact
-
-Trustworthy Cyber Futures Lab  
-Department of Computer Science  
-MacEwan University  
-Edmonton, Alberta, Canada
