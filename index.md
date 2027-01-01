@@ -75,12 +75,12 @@ title: Home
 
             <div class="research-number">01</div>
 
-            <h3>Cryptocurrency and Blockchain Forensics</h3>
+            <h3>Cryptocurrency Forensics and Blockchain Profiling</h3>
 
             <p>
-                Blockchain transaction analysis, behavioral
-                profiling, cryptocurrency-related cybercrime,
-                illicit financial activity, and digital forensics.
+                Cryptocurrency forensics, blockchain transaction analysis,
+                behavioral profiling, illicit financial activity detection,
+                and data-driven investigation of cryptocurrency-related cybercrime.
             </p>
 
             <a href="{{ '/research/#blockchain' | relative_url }}"
